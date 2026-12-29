@@ -53,6 +53,7 @@ A menu-driven to-do list that keeps your tasks between runs.
 `python todo.py`
 
 
+
 ## 4. Word Frequency Counter
 
 Reads a text file and shows its most frequently used words.
@@ -66,6 +67,7 @@ Reads a text file and shows its most frequently used words.
 ### Run
 
 `python word_counter.py`
+
 
 
 ## 5. Marks Analyser
