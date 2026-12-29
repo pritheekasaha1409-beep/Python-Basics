@@ -66,3 +66,25 @@ Reads a text file and shows its most frequently used words.
 ### Run
 
 `python word_counter.py`
+
+
+## 5. Marks Analyser
+
+Reads student marks from a CSV file and summarises the results.
+
+### Features
+
+- Shows the average marks
+- Shows the highest and lowest scorers
+- Skips invalid entries and handles a missing file
+
+### Sample `marks.csv`
+
+    name,marks
+    Asha,82
+    Ravi,67
+    Meena,91
+
+### Run
+
+`python marks_analyser.py`
