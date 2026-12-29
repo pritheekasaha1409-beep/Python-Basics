@@ -1,6 +1,9 @@
 # Python-Basics
 Five small scripts on Python Fundamentals
 
+
+
+
 ## 1. Simple Calculator
 
 A menu-driven calculator that performs addition, subtraction, multiplication, division and factorial.
@@ -17,6 +20,8 @@ The menu repeats until you enter 0.
 
 `python calculator.py`
 
+
+
 ## 2. Number Guessing Game
 
 The computer picks a random number from 1 to 100, and you try to guess it.
@@ -31,6 +36,8 @@ The computer picks a random number from 1 to 100, and you try to guess it.
 
 `python guessing_game.py`
 
+
+
 ## 3. To-Do List
 
 A menu-driven to-do list that keeps your tasks between runs.
@@ -44,3 +51,18 @@ A menu-driven to-do list that keeps your tasks between runs.
 ### Run
 
 `python todo.py`
+
+
+## 4. Word Frequency Counter
+
+Reads a text file and shows its most frequently used words.
+
+### Features
+
+- Ignores capital letters and punctuation
+- Displays the top 10 words with their counts
+- Handles a missing file
+
+### Run
+
+`python word_counter.py`
