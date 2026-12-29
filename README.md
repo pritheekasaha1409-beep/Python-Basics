@@ -1,11 +1,11 @@
 # Python-Basics
 Five small scripts on Python Fundamentals
 
-# 1. Simple Calculator
+## 1. Simple Calculator
 
 A menu-driven calculator that performs addition, subtraction, multiplication, division and factorial.
 
-## How it works
+### How it works
 
 1. Choose an operation from the menu.
 2. Enter the number(s). Invalid input shows "Invalid number!".
@@ -13,7 +13,7 @@ A menu-driven calculator that performs addition, subtraction, multiplication, di
 
 The menu repeats until you enter 0.
 
-## Run
+### Run
 
 `python calculator.py`
 
@@ -31,3 +31,16 @@ The computer picks a random number from 1 to 100, and you try to guess it.
 
 `python guessing_game.py`
 
+## 3. To-Do List
+
+A menu-driven to-do list that keeps your tasks between runs.
+
+### Features
+
+- View, add and delete tasks
+- Tasks are saved in `tasks.txt`
+- Handles invalid input
+
+### Run
+
+`python todo.py`

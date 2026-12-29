@@ -1,0 +1,5 @@
+Finish five Python scripts
+Update the README
+Push code to GitHub
+Complete Google's Intro to Gen AI path
+Practise Python for 1 hour
