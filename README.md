@@ -17,3 +17,17 @@ The menu repeats until you enter 0.
 
 `python calculator.py`
 
+## 2. Number Guessing Game
+
+The computer picks a random number from 1 to 100, and you try to guess it.
+
+### How it works
+
+1. Enter your guess.
+2. The program says whether it is too high or too low.
+3. Keep guessing until you get it right. The number of attempts is then shown.
+
+### Run
+
+`python guessing_game.py`
+
